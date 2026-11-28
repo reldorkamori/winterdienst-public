@@ -2,6 +2,16 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.19 – 2026-11-28
+
+### Neue Funktionen
+- **Schulungsübersicht:** Mitarbeiter können jetzt direkt in der Übersicht als anwesend markiert werden. Administratoren und Manager können dort außerdem Teilnehmer hinzufügen und Schulungen abschließen – wie auf der Detailseite einer Schulung.
+
+### Verbesserungen
+- Nach dem Abschluss einer Schulung ist die Anwesenheit endgültig und kann nicht mehr geändert werden.
+- Beim Abschließen werden alle zu diesem Zeitpunkt angemeldeten Teilnehmer berücksichtigt – auch wenn die Seite in der Zwischenzeit nicht neu geladen wurde.
+- Abwesende Mitarbeiter werden beim Hinzufügen in der Übersicht gekennzeichnet.
+
 ## v1.1.18 – 2026-11-28
 
 ### Verbesserungen
