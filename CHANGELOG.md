@@ -2,6 +2,11 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.16 – 2026-11-28
+
+### Verbesserungen
+- **Datumseingabe auf Deutsch:** In allen Datumsfeldern kann das Datum jetzt direkt eingetippt werden, ohne dass es gelöscht wird – z. B. `05.03.2026`, `5.3.2026` oder `05032026`. Angezeigt wird immer `TT.MM.JJJJ`. Ein unvollständig eingegebenes Jahr wird nicht übernommen.
+
 ## v1.1.15 – 2026-11-28
 
 ### Verbesserungen
