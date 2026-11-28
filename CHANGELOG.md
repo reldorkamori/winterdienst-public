@@ -2,6 +2,11 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.20 – 2026-11-28
+
+### Neue Funktionen
+- **Dokumente-Übersicht:** Neuer Menüpunkt „Dokumente" für Administratoren und Manager. Er zeigt alle Dokumente der Mitarbeiter auf einen Blick – mit Filtern nach Status, Typ, Mitarbeiter und bald ablaufenden Dokumenten, Fotovorschau und direktem Freigeben oder Ablehnen. Dokumente ausgeschiedener Mitarbeiter sind als „inaktiv" gekennzeichnet. Die Seite „Freigaben" bleibt die Liste der offenen Aufgaben.
+
 ## v1.1.19 – 2026-11-28
 
 ### Neue Funktionen
