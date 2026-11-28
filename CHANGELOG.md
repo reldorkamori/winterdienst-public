@@ -2,6 +2,15 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.14 – 2026-11-28
+
+### Neu
+- **Teilnehmer hinzufügen bei Veranstaltungen:** Administratoren und Manager können jetzt – wie bei Schulungen – mehrere Mitarbeiter direkt und bereits genehmigt zu einer Veranstaltung hinzufügen, solange sie veröffentlicht, nicht abgesagt und noch nicht begonnen ist. Offene Anfragen werden dabei genehmigt, die Personen erhalten die Bestätigungs-E-Mail. Auch zuvor entfernte Teilnehmer lassen sich so wieder hinzufügen.
+
+### Verbesserungen
+- Einheitlicher Hinweis „Nicht alle Teilnehmer wurden hinzugefügt" bei Schulungen und Veranstaltungen.
+- Hilfe und „Fehlermeldungen A–Z" beschreiben die neue Aktion und ihre Meldungen.
+
 ## v1.1.13 – 2026-10-13
 
 ### Neu
