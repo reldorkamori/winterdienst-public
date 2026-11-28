@@ -2,6 +2,14 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.18 – 2026-11-28
+
+### Verbesserungen
+- **Pflichtfelder bei Dokumenten:** Die Bezeichnung ist nur noch beim Typ „Sonstiges" Pflicht, „Berechtigt zu" nur beim Flughafenausweis. Der Typ bleibt immer Pflicht. Ohne Bezeichnung wird der Dokumenttyp als Titel angezeigt.
+- **Flughafenausweis** benötigt keine Rückseite mehr.
+- **Freigabe ohne Foto:** Administratoren und Manager können Dokumente und Führerscheine jetzt auch ohne Foto freigeben („Kein Foto"). Ist nur ein Foto vorhanden, gilt es als Vorderseite.
+- Für einen freigegebenen Nachweis ohne Foto kann ein Foto nur noch über die Verwaltung ergänzt werden.
+
 ## v1.1.17 – 2026-11-28
 
 ### Neue Funktionen
