@@ -2,6 +2,16 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.17 – 2026-11-28
+
+### Neue Funktionen
+- **Teilnehmer immer hinzufügen:** Administratoren und Manager können Mitarbeiter jetzt auch dann zu einer Schulung oder Veranstaltung hinzufügen, wenn eine Doppelbuchung besteht (z. B. Schneelogistik 1 und 2), der Termin voll ist, bereits begonnen hat oder noch nicht veröffentlicht ist. Die Ergebnisliste zeigt dazu jeweils einen Hinweis. Nur abgesagte Termine und abgeschlossene Schulungen bleiben gesperrt. Mitarbeiter selbst können sich weiterhin nicht doppelt anmelden.
+
+### Verbesserungen
+- Bei noch nicht veröffentlichten Terminen werden keine Bestätigungs- oder Entfernungs-E-Mails verschickt; Teilnehmer können dort auch wieder entfernt werden.
+- Nicht veröffentlichte Termine erscheinen nicht im Dashboard oder unter „Meine Termine" der Mitarbeiter.
+- Überbuchte Termine lassen sich weiter bearbeiten, solange das Teilnehmerlimit nicht gesenkt wird.
+
 ## v1.1.16 – 2026-11-28
 
 ### Verbesserungen
