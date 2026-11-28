@@ -2,6 +2,14 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.15 – 2026-11-28
+
+### Verbesserungen
+- **Benachrichtigung senden:** Die Vorschau hat jetzt eine feste Größe – die Schaltflächen springen beim Laden nicht mehr. Lange Betreffzeilen werden einzeilig gekürzt (vollständig beim Darüberfahren), Hinweise erscheinen direkt in der Vorschau, und während des Ladens ist ein Ladesymbol zu sehen.
+- **Umschalter** (Meine Termine, Schulungsübersicht, Kalender, Vorschaubreite) behalten ihre Markierung auch bei schnellem Wechseln.
+- **Suche:** Der Hinweis „Eintrag nicht gefunden" erscheint nur noch einmal.
+- In der Vorlagenbearbeitung wird der Betreff weiterhin vollständig angezeigt.
+
 ## v1.1.14 – 2026-11-28
 
 ### Neu
