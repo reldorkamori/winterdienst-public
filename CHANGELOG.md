@@ -2,6 +2,11 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.22 — Security updates: dependencies, Node 24, image refresh – 2026-11-29
+
+### Sicherheit
+- **Sicherheitsupdates:** Abhängigkeiten, Laufzeitumgebung (Node.js 24) und Server-Basisimages wurden auf aktuelle, abgesicherte Versionen gebracht. Keine sichtbaren Änderungen.
+
 ## v1.1.21 — Dashboard „Aktuelles“ with images and PDFs (#61) – 2026-11-29
 
 ### Neue Funktionen
