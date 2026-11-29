@@ -2,6 +2,12 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.21 — Dashboard „Aktuelles“ with images and PDFs (#61) – 2026-11-29
+
+### Neue Funktionen
+- **„Aktuelles" auf dem Dashboard:** Administratoren und Manager können oben auf dem Dashboard einen Infobereich für alle Mitarbeiter pflegen – mit formatiertem Text (Überschriften, Listen, Links), Bildern und PDF-Anhängen. Einseitige PDFs werden direkt als Vorschau angezeigt, mehrseitige als Link zum Öffnen. Bilder bis 5 MB, PDFs bis 10 MB.
+- Speichern zwei Personen gleichzeitig, erhält die zweite einen Hinweis und kann die aktuelle Fassung neu laden, ohne versehentlich Änderungen zu überschreiben.
+
 ## v1.1.20 – 2026-11-28
 
 ### Neue Funktionen
