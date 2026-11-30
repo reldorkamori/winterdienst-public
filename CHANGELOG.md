@@ -2,6 +2,14 @@
 
 Öffentliches Änderungsprotokoll der Winterdienst-Plattform. Neueste Version zuerst.
 
+## v1.1.23 — Security fixes: tenant deactivation, import guard, backup hardening – 2026-11-30
+
+### Sicherheit
+- **Deaktivierte Mandanten werden vollständig gesperrt:** Beim Deaktivieren werden alle Sitzungen beendet; Anmeldung, Passwort-Zurücksetzen, öffentliche Schulungslinks und E-Mail-Versand sind für den Mandanten gesperrt. Mandanten können in der Mandantenverwaltung wieder aktiviert werden.
+- **Sicherere Mitarbeiter-Importe:** Excel-Dateien werden vor dem Einlesen strukturell geprüft; gleichzeitige Importe sind begrenzt.
+- **Fähigkeitsfotos:** Mitarbeitende können nur noch eigene Fotos löschen; Administratoren und Manager weiterhin alle.
+- **Sicherere Backups:** Backup-Dateien sind nur noch für den Server-Benutzer lesbar; externe Backups werden verschlüsselt.
+
 ## v1.1.22 — Security updates: dependencies, Node 24, image refresh – 2026-11-29
 
 ### Sicherheit
